@@ -11,12 +11,12 @@ _____
 
 ## What it demonstrates
 
-_The one flow this prototype proves._
+Digest of repeated topics from feedback and support tickets. It's a page where PM can read through all of them, recategorize, check more evidence. 
 
 _____
 
 ## Debrief
 
-- **What worked:** _____
-- **What broke / felt like a toy:** _____
-- **What I'd change next pass:** _____
+- **What worked:** Nice design of overview of tickets behind topics
+- **What broke / felt like a toy:** Not possible to change categories
+- **What I'd change next pass:** Add creating of Jira straight from the page, recategorize possibility to work.
